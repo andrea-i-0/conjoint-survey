@@ -83,15 +83,8 @@ strength_1:
     '5': '5'
     '6': '6'
     7 - Strongly prefer Probability: '7'
-maxprice_1:
-  index: 10
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
 choice_2:
-  index: 11
+  index: 10
   type: mc_buttons
   label: Based on the scenario above, which sample type would you choose?
   label_html: Based on the scenario above, which sample type would you choose?
@@ -99,7 +92,7 @@ choice_2:
     Probability-based online panel: prob
     Nonprobability online panel: nwp
 strength_2:
-  index: 12
+  index: 11
   type: mc_buttons
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
@@ -111,15 +104,8 @@ strength_2:
     '5': '5'
     '6': '6'
     7 - Strongly prefer Probability: '7'
-maxprice_2:
-  index: 13
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
 choice_3:
-  index: 14
+  index: 12
   type: mc_buttons
   label: Based on the scenario above, which sample type would you choose?
   label_html: Based on the scenario above, which sample type would you choose?
@@ -127,6 +113,27 @@ choice_3:
     Probability-based online panel: prob
     Nonprobability online panel: nwp
 strength_3:
+  index: 13
+  type: mc_buttons
+  label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
+  label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
+  options:
+    1 - Strongly prefer Nonprobability: '1'
+    '2': '2'
+    '3': '3'
+    4 - No preference: '4'
+    '5': '5'
+    '6': '6'
+    7 - Strongly prefer Probability: '7'
+choice_4:
+  index: 14
+  type: mc_buttons
+  label: Based on the scenario above, which sample type would you choose?
+  label_html: Based on the scenario above, which sample type would you choose?
+  options:
+    Probability-based online panel: prob
+    Nonprobability online panel: nwp
+strength_4:
   index: 15
   type: mc_buttons
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
@@ -139,43 +146,8 @@ strength_3:
     '5': '5'
     '6': '6'
     7 - Strongly prefer Probability: '7'
-maxprice_3:
-  index: 16
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
-choice_4:
-  index: 17
-  type: mc_buttons
-  label: Based on the scenario above, which sample type would you choose?
-  label_html: Based on the scenario above, which sample type would you choose?
-  options:
-    Probability-based online panel: prob
-    Nonprobability online panel: nwp
-strength_4:
-  index: 18
-  type: mc_buttons
-  label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
-  label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
-  options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
-    4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
-maxprice_4:
-  index: 19
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
 choice_5:
-  index: 20
+  index: 16
   type: mc_buttons
   label: Based on the scenario above, which sample type would you choose?
   label_html: Based on the scenario above, which sample type would you choose?
@@ -183,7 +155,7 @@ choice_5:
     Probability-based online panel: prob
     Nonprobability online panel: nwp
 strength_5:
-  index: 21
+  index: 17
   type: mc_buttons
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
@@ -195,15 +167,8 @@ strength_5:
     '5': '5'
     '6': '6'
     7 - Strongly prefer Probability: '7'
-maxprice_5:
-  index: 22
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
 choice_6:
-  index: 23
+  index: 18
   type: mc_buttons
   label: Based on the scenario above, which sample type would you choose?
   label_html: Based on the scenario above, which sample type would you choose?
@@ -211,7 +176,7 @@ choice_6:
     Probability-based online panel: prob
     Nonprobability online panel: nwp
 strength_6:
-  index: 24
+  index: 19
   type: mc_buttons
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
@@ -223,11 +188,4 @@ strength_6:
     '5': '5'
     '6': '6'
     7 - Strongly prefer Probability: '7'
-maxprice_6:
-  index: 25
-  type: text
-  label: In this situation, what is the highest price (in €) you would pay for the
-    Probability-based online panel?
-  label_html: In this situation, what is the highest price (in €) you would pay for
-    the Probability-based online panel?
 
