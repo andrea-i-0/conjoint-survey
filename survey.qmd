@@ -163,12 +163,6 @@ sd_question(
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
 )
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_1",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
-)
 ```
 
 --- task_2
@@ -194,12 +188,6 @@ sd_question(
   id     = "strength_2",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
-)
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_2",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
 )
 ```
 
@@ -227,12 +215,6 @@ sd_question(
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
 )
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_3",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
-)
 ```
 
 --- task_4
@@ -258,12 +240,6 @@ sd_question(
   id     = "strength_4",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
-)
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_4",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
 )
 ```
 
@@ -291,12 +267,6 @@ sd_question(
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
 )
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_5",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
-)
 ```
 
 --- task_6
@@ -322,12 +292,6 @@ sd_question(
   id     = "strength_6",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
-)
-
-sd_question(
-  type   = "numeric",
-  id     = "maxprice_6",
-  label  = "In this situation, what is the highest price (in &euro;) you would pay for the Probability-based online panel?"
 )
 ```
 
