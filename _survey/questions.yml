@@ -72,17 +72,17 @@ choice_1:
     Nonprobability online panel: nwp
 strength_1:
   index: 9
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 choice_2:
   index: 10
   type: mc_buttons
@@ -93,17 +93,17 @@ choice_2:
     Nonprobability online panel: nwp
 strength_2:
   index: 11
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 choice_3:
   index: 12
   type: mc_buttons
@@ -114,17 +114,17 @@ choice_3:
     Nonprobability online panel: nwp
 strength_3:
   index: 13
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 choice_4:
   index: 14
   type: mc_buttons
@@ -135,17 +135,17 @@ choice_4:
     Nonprobability online panel: nwp
 strength_4:
   index: 15
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 choice_5:
   index: 16
   type: mc_buttons
@@ -156,17 +156,17 @@ choice_5:
     Nonprobability online panel: nwp
 strength_5:
   index: 17
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 choice_6:
   index: 18
   type: mc_buttons
@@ -177,15 +177,15 @@ choice_6:
     Nonprobability online panel: nwp
 strength_6:
   index: 19
-  type: mc_buttons
+  type: mc
   label: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   label_html: On a scale from 1 to 7, which sample type do you prefer, and how strongly?
   options:
-    1 - Strongly prefer Nonprobability: '1'
-    '2': '2'
-    '3': '3'
+    1 - Strongly prefer nonprobability: '1'
+    2 - Prefer nonprobability: '2'
+    3 - Slightly prefer nonprobability: '3'
     4 - No preference: '4'
-    '5': '5'
-    '6': '6'
-    7 - Strongly prefer Probability: '7'
+    5 - Slightly prefer probability: '5'
+    6 - Prefer probability: '6'
+    7 - Strongly prefer probability: '7'
 
