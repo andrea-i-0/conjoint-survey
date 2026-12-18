@@ -16,11 +16,13 @@ choice_options <- c(
 )
 
 strength_options <- c(
-  "1 - Strongly prefer Nonprobability" = "1",
-  "2" = "2", "3" = "3",
+  "1 - Strongly prefer nonprobability" = "1",
+  "2 - Prefer nonprobability"          = "2",
+  "3 - Slightly prefer nonprobability" = "3",
   "4 - No preference"                  = "4",
-  "5" = "5", "6" = "6",
-  "7 - Strongly prefer Probability"    = "7"
+  "5 - Slightly prefer probability"    = "5",
+  "6 - Prefer probability"             = "6",
+  "7 - Strongly prefer probability"    = "7"
 )
 ```
 
@@ -158,7 +160,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_1",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
@@ -184,7 +186,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_2",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
@@ -210,7 +212,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_3",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
@@ -236,7 +238,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_4",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
@@ -262,7 +264,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_5",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
@@ -288,7 +290,7 @@ sd_question(
 )
 
 sd_question(
-  type   = "mc_buttons",
+  type   = "mc",
   id     = "strength_6",
   label  = "On a scale from 1 to 7, which sample type do you prefer, and how strongly?",
   option = strength_options
